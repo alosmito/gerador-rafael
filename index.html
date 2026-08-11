@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="conteudo">
+
+        <div class="conteudo-titulo">
+            <img src="download.png" alt="Cadeado fechado">
+            <h2 class="titulo-principal">Gerador de senhas</h2>
+            <h3 class="titulo-secundario">
+                Gere instantaneamente uma senha aleatória e segura
+            </h3>
+        </div>
+
+        <div class="conteudo-senha">
+            <label for="campo-senha">Senha</label>
+            <input type="text" id="campo-senha" readonly>
+        </div>
+
+        <div class="parametro">
+
+            <h3 class="parametro-titulo">Personalize sua senha</h3>
+
+            <div class="parametro-coluna-senha">
+
+                <div class="parametro-senha">
+
+                    <h4 class="parametro-senha-titulo">
+                        Número de caracteres
+                    </h4>
+
+                    <div class="parametro-senha-botoes">
+                        <button class="parametro-senha-botao">-</button>
+
+                        <p class="parametro-senha-texto">12</p>
+
+                        <button class="parametro-senha-botao">+</button>
+                    </div>
+
+                </div>
+
+                <div class="parametro-senha">
+
+                    <h4 class="parametro-senha-titulo">
+                        Características da senha
+                    </h4>
+
+                    <div class="parametro-senha-checkbox">
+                        <input type="checkbox" id="maiuscula" class="checkbox" checked>
+                        <label for="maiuscula">Letras maiúsculas</label>
+                    </div>
+
+                    <div class="parametro-senha-checkbox">
+                        <input type="checkbox" id="minuscula" class="checkbox">
+                        <label for="minuscula">Letras minúsculas</label>
+                    </div>
+
+                    <div class="parametro-senha-checkbox">
+                        <input type="checkbox" id="numero" class="checkbox">
+                        <label for="numero">Números</label>
+                    </div>
+
+                    <div class="parametro-senha-checkbox">
+                        <input type="checkbox" id="simbolo" class="checkbox">
+                        <label for="simbolo">Símbolos</label>
+                    </div>
+
+                </div>
+
+                <div class="parametro-senha">
+
+                    <h4 class="parametro-senha-titulo">
+                        Força da senha
+                    </h4>
+
+                    <div class="barra">
+                        <div class="forca fraca"></div>
+                    </div>
+
+                    <div class="parametro-senha-textos">
+                        <p>Fraca</p>
+                        <p>Média</p>
+                        <p>Forte</p>
+                    </div>
+
+                    <p class="entropia"></p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>

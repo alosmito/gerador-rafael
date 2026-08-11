@@ -1,0 +1,168 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0b1d4d;
+    color:#fff;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.conteudo{
+    width:90%;
+    max-width:900px;
+    margin:40px auto;
+}
+
+.conteudo-titulo{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.conteudo-titulo img{
+    width:50px;
+    margin-bottom:15px;
+}
+
+.titulo-principal{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.titulo-secundario{
+    font-size:20px;
+    font-weight:normal;
+}
+
+.conteudo-senha{
+    background:#0f5fc4;
+    padding:20px;
+    margin-top:30px;
+    border-bottom:5px solid #00e5ff;
+}
+
+.conteudo-senha label{
+    display:block;
+    margin-bottom:10px;
+    font-weight:bold;
+}
+
+#campo-senha{
+    width:100%;
+    border:none;
+    background:transparent;
+    color:white;
+    font-size:24px;
+    outline:none;
+}
+
+.parametro{
+    border:2px solid #00bfff;
+    padding:30px;
+    margin-top:30px;
+}
+
+.parametro-titulo{
+    font-size:34px;
+    margin-bottom:30px;
+}
+
+.parametro-coluna-senha{
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.parametro-senha{
+    flex:1;
+    min-width:220px;
+}
+
+.parametro-senha-titulo{
+    margin-bottom:20px;
+    font-size:22px;
+}
+
+.parametro-senha-botoes{
+    display:flex;
+    align-items:center;
+}
+
+.parametro-senha-botao{
+    width:60px;
+    height:60px;
+    background:#002b5c;
+    color:#fff;
+    border:2px solid #00bfff;
+    font-size:28px;
+    cursor:pointer;
+}
+
+.parametro-senha-botao:hover{
+    background:#005eff;
+}
+
+.parametro-senha-texto{
+    width:80px;
+    height:60px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-top:2px solid #00bfff;
+    border-bottom:2px solid #00bfff;
+    font-size:28px;
+}
+
+.parametro-senha-checkbox{
+    margin-bottom:10px;
+    font-size:18px;
+}
+
+.checkbox{
+    width:18px;
+    height:18px;
+    margin-right:8px;
+}
+
+.barra{
+    width:100%;
+    height:30px;
+    background:#163d73;
+    margin:20px 0;
+}
+
+.forca{
+    height:100%;
+    width:30%;
+    transition:0.3s;
+}
+
+.fraca{
+    background:#ff1e1e;
+    width:30%;
+}
+
+.media{
+    background:#ffd000;
+    width:60%;
+}
+
+.forte{
+    background:#00ff6a;
+    width:100%;
+}
+
+.parametro-senha-textos{
+    display:flex;
+    justify-content:space-between;
+    margin-top:10px;
+}
+
+.entropia{
+    margin-top:20px;
+    color:#00e5ff;
+    font-weight:bold;
+}
